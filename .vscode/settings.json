@@ -1,0 +1,13 @@
+{
+    "python.defaultInterpreterPath": "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment\\venv\\Scripts\\python.exe",
+    "python.venvPath": "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment",
+    "python.venvFolders": ["venv"],
+    "python.analysis.venvPath": "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment",
+    "python.analysis.extraPaths": [
+        "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment",
+        "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment\\venv\\Lib\\site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.diagnosticMode": "openFilesOnly",
+    "python.languageServer": "Pylance"
+}

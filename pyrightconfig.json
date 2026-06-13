@@ -1,0 +1,15 @@
+{
+    "venvPath": "c:\\Users\\Shiksha\\OneDrive\\Desktop\\Assignment",
+    "venv": "venv",
+    "pythonVersion": "3.13",
+    "pythonPlatform": "Windows",
+    "typeCheckingMode": "off",
+    "useLibraryCodeForTypes": true,
+    "reportMissingImports": false,
+    "reportMissingModuleSource": false,
+    "exclude": [
+        "venv",
+        ".mypy_cache",
+        "**/__pycache__"
+    ]
+}
